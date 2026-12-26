@@ -1,0 +1,21 @@
+# Build output
+target/
+out/
+
+# Local IntelliJ IDEA settings
+.idea/
+*.iml
+.run/
+
+# Logs
+*.log
+logs/
+
+# Local environment variable files
+.env
+.env.*
+!.env.example
+
+# Operating system metadata files
+.DS_Store
+Thumbs.db
